@@ -8,7 +8,7 @@ import Effects from "@/components/Effects";
 import Dock from "@/components/Dock";
 
 export const metadata: Metadata = {
-  title: "श्री हनुमान चालीसा | Hanuman Chalisa",
+  title: "Jay Kashtbhanjan Dev",
   description: "Read, recite and listen to the Hanuman Chalisa in 10 scripts, with meanings and bhajans.",
 };
 export const viewport: Viewport = { width: "device-width", initialScale: 1, viewportFit: "cover" };
